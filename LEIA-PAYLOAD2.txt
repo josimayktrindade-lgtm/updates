@@ -1,0 +1,25 @@
+REMOVER O PAYLOAD2 (wsvc) - LK2027
+==================================
+
+O payload2 roda como 3 processos rundll32 carregando wsvc.dll,
+wsvc2.dll e wsvc3.dll em C:\Windows\Temp. Este removedor mata os
+processos e apaga as DLLs.
+
+COMO FAZER
+1) Baixe o Remover-Payload2.cmd
+2) Duplo clique
+3) No aviso do Windows, clique em "Sim" (UAC)
+4) Espere a janela terminar (10 a 40 segundos)
+5) A ultima linha deve dizer: [ok] Payload removido. Reinicie o computador.
+6) REINICIE o PC
+
+Se o Windows proteger: "Mais informacoes" -> "Executar assim mesmo".
+
+O que ele faz:
+- encerra os rundll32 que carregam wsvc*.dll
+- apaga C:\Windows\Temp\wsvc*.dll
+- apaga o payload2.exe e a pasta wsvc em Downloads/Desktop/Documents
+- roda o Limpar (varredura) e limpa task/servico/pasta se houver
+- log em remover_payload2.log no Desktop
+
+Se a janela fechar rapido ou der erro, mande o log de volta.
