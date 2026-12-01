@@ -1,0 +1,24 @@
+REMOVER O PROGRAMA DE TESTE - LK2027
+====================================
+
+Esse arquivo apaga o programa que foi instalado para o teste e os
+resquicios dele (tarefa de inicializacao, pasta e servico).
+
+COMO FAZER
+1) Baixe o arquivo "Remover-Atualizacao.cmd".
+2) Duplo clique nele.
+3) O Windows vai pedir permissao (UAC): clique em "Sim".
+   (Se aparecer "Windows protegeu o PC", clique em "Mais informacoes"
+   e depois em "Executar assim mesmo".)
+4) Espere a janela preta terminar sozinha (leva de 10 a 40 segundos).
+5) Leia a ultima linha: deve dizer "[ok] Nenhuma pasta de payload restante".
+6) REINICIE o computador.
+
+O que ele faz:
+- encerra o programa que estiver rodando;
+- remove a tarefa que o reiniciava no boot;
+- remove a pasta em C:\ProgramData e o servico do driver;
+- roda uma segunda verificacao (Limpar.exe) e limpa exclusoes do Defender.
+
+Log: o resultado fica em limpeza_lk.log no Desktop (pode apagar depois).
+Se a janela fechar rapido demais ou der erro, mande esse log de volta.
